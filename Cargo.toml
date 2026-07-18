@@ -14,7 +14,7 @@ categories = ["api-bindings"]
 publish = true
 
 [lib]
-doctest = false
+doctest = true
 
 # =============================================================================
 # Features

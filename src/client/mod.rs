@@ -63,11 +63,11 @@ use crate::request_rate::RequestRate;
 /// How to use this structure's methods in a builder pattern:
 ///
 /// ```rust
-/// let mut my_settings = google_maps::Client::try_new(YOUR_GOOGLE_API_KEY_HERE)
-///     .with_max_delay(std::time::Duration::from_secs(32))
-///     .with_max_retries(10)
+/// # use google_maps::prelude::*;
+/// let my_settings = Client::try_new("YOUR_GOOGLE_API_KEY_HERE")?
 ///     .with_rate(&Api::All, 1, std::time::Duration::from_secs(2))
 ///     .build();
+/// # Ok::<(), GoogleMapsError>(())
 /// ```
 
 #[derive(Clone, Debug)]
